@@ -1,8 +1,16 @@
 # Hi, I'm Zimberkik 👋
 
+[![Followers](https://img.shields.io/github/followers/Zimberkik?label=followers&style=flat-square&color=2ea44f)](https://github.com/Zimberkik?tab=followers)
+[![Projects](https://img.shields.io/badge/projects-40%2B-2ea44f?style=flat-square)](#-minecraft-mods)
+[![License](https://img.shields.io/badge/license-MIT-blue?style=flat-square)](https://github.com/Zimberkik/ZimCut/blob/main/LICENSE.txt)
+
 Java developer from Russia. I build **Minecraft mods** and small **Windows & Android apps** — mostly tools I want to use myself, then polish until they feel right.
 
-**40+ projects built over the last months.** I'm uploading them here gradually, one repository at a time.
+<p align="center">
+  <a href="https://github.com/Zimberkik/ZimCut">
+    <img src="https://raw.githubusercontent.com/Zimberkik/ZimCut/main/banner.png" alt="ZimCut — a tiny Java video editor" width="100%">
+  </a>
+</p>
 
 ---
 
