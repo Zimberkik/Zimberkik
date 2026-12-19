@@ -1,7 +1,7 @@
 # Hi, I'm Zimberkik 👋
 
 [![Followers](https://img.shields.io/github/followers/Zimberkik?label=followers&style=flat-square&color=2ea44f)](https://github.com/Zimberkik?tab=followers)
-[![Projects](https://img.shields.io/badge/projects-51-2ea44f?style=flat-square)](#-minecraft-mods)
+[![Projects](https://img.shields.io/badge/projects-52-2ea44f?style=flat-square)](#-minecraft-mods)
 [![License](https://img.shields.io/badge/license-MIT-blue?style=flat-square)](https://github.com/Zimberkik/ZimCut/blob/main/LICENSE.txt)
 
 Java developer from Russia. I build **Minecraft mods** and small **Windows & Android apps** — mostly tools I want to use myself, then polish until they feel right.
@@ -49,6 +49,7 @@ Java developer from Russia. I build **Minecraft mods** and small **Windows & And
 ## 🛠 Scripts
 
 - **[VentoyHide](https://github.com/Zimberkik/VentoyHide)** — hides the Ventoy `VTOYEFI` partition from Explorer
+- **[LockScreenPhoneSync](https://github.com/Zimberkik/LockScreenPhoneSync)** — lock-screen wallpaper on a spacedesk phone monitor
 
 ---
 
